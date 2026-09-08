@@ -1,194 +1,191 @@
-# 👋 Hi, I'm Gokul Chandra Swain
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Scientist+%F0%9F%9A%80;Python+%7C+Pandas+%7C+NumPy+%7C+SQL;Data+Analysis+%7C+Machine+Learning;Turning+Data+into+Insights+%F0%9F%93%8A" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=800&color=36BCF7&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B+I'm+Gokul+Chandra+Swain;Aspiring+Data+Scientist+%F0%9F%9A%80;Python+%7C+Pandas+%7C+NumPy+%7C+SQL;Data+Analysis+%7C+Machine+Learning;Turning+Data+into+Insights+%F0%9F%93%8A" alt="Typing Animation"/>
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="500">
+  <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="450"/>
+</p>
+
+<h2 align="center">📊 Data Science • Analytics • Machine Learning 🤖</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Expert%20in%20Progress-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-Computing-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Data%20Visualization-Matplotlib%20%7C%20Seaborn-4EAA25?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧠 About Me
 
-🎓 **BCA Graduate**
-📚 Currently studying **Data Science**
-🐍 Passionate about **Python & Data Analysis**
-📊 Interested in **Data Science & Machine Learning**
-🔎 Love exploring and cleaning real-world datasets
-🚀 Building projects to improve my practical skills
-🎯 Working towards becoming a **Professional Data Scientist**
-
----
-
-## 🛠️ Tech Stack
-
-### 🐍 Programming
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### 📊 Data Science & Analytics
-
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
-
-### 🗄️ Database
-
-<p>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### 📈 Visualization
-
-<p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
-
-### 🔧 Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
+🎓 BCA Graduate
+📚 Currently learning **Data Science**
+🐍 Working with **Python & Pandas**
+📊 Interested in **Data Analysis & Visualization**
+🤖 Exploring **Machine Learning**
+🔎 Interested in turning raw data into meaningful insights
+💻 Building practical Data Science projects
 
 ---
 
-## 📚 My Data Science Journey
+## 🚀 My Data Science Journey
 
 ```text
-                 🐍 Python
-                     │
-                     ▼
-                 🔢 NumPy
-                     │
-                     ▼
-                 🐼 Pandas
-                     │
-                     ▼
-              📊 Data Visualization
-                     │
-                     ▼
-              📐 Statistics
-                     │
-                     ▼
-                 🗄️ SQL
-                     │
-                     ▼
-              🔍 EDA & Data Cleaning
-                     │
-                     ▼
-              🤖 Machine Learning
-                     │
-                     ▼
-              🚀 Real-World Projects
+Python
+   ↓
+NumPy
+   ↓
+Pandas
+   ↓
+Data Cleaning
+   ↓
+EDA
+   ↓
+Data Visualization
+   ↓
+Statistics
+   ↓
+SQL
+   ↓
+Machine Learning
+   ↓
+Real-World Projects 🚀
 ```
 
 ---
 
-## 📊 Data Science Skills
+## ⚡ Tech Stack
 
-```text
-Python              ████████████████████ 90%
-Pandas              ██████████████████░░ 85%
-NumPy               ██████████████████░░ 85%
-Matplotlib          █████████████████░░░ 80%
-Statistics          ████████████████░░░░ 75%
-SQL                 ███████████████░░░░░ 70%
-Machine Learning    ██████████░░░░░░░░░░ 50%
-```
+<p align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python,numpy,pandas,mysql,git,github,vscode,jupyter"/>
 
-## 🚀 Projects
+</p>
 
-### 📊 Data Analysis
+<p align="center">
 
-* 📚 Book Web Scraping & Analysis
-* 🧹 Data Cleaning Projects
-* 📈 Exploratory Data Analysis
-* 🛒 Sales Data Analysis
-* 👥 Customer Data Analysis
+<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Statistics-Data%20Science-8E44AD?style=for-the-badge"/>
 
-### 🤖 Machine Learning
-
-🚧 **Currently Learning — Projects Coming Soon!**
+</p>
 
 ---
 
-## 🎯 My Learning Roadmap
+## 📊 Data Science Workflow
 
-* [x] Python
-* [x] NumPy
-* [x] Pandas
-* [x] Matplotlib
-* [ ] Seaborn
-* [ ] Advanced Statistics
-* [ ] SQL
-* [ ] Exploratory Data Analysis
-* [ ] Machine Learning
-* [ ] Feature Engineering
-* [ ] Deep Learning
-* [ ] Deployment
+<p align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=700&color=00C853&center=true&vCenter=true&width=750&lines=Collect+Data+%F0%9F%93%A5;Clean+Data+%F0%9F%A7%B9;Explore+Data+%F0%9F%94%8E;Visualize+Data+%F0%9F%93%8A;Build+Models+%F0%9F%A4%96;Generate+Insights+%F0%9F%92%A1" />
+
+</p>
+
+---
+
+## 🔥 Featured Projects
+
+### 🪙 Cryptocurrency Data Analysis
+
+> Collecting cryptocurrency market data using the **CoinGecko API** and analyzing it with Python and Pandas.
+
+**Tools:** Python • Requests • Pandas • NumPy • API • Data Analysis
+
+### 🚗 Car Data Analysis
+
+> Exploring automobile datasets, cleaning data and finding useful patterns through visualization.
+
+**Tools:** Python • Pandas • Matplotlib • Seaborn
+
+### 💼 Indian Job Market Analysis
+
+> Analyzing job-market data to understand salaries, skills, experience and hiring trends.
+
+**Tools:** Python • Pandas • EDA • Visualization
+
+### 📚 Book Data Scraper
+
+> Collecting book information using web scraping and converting the data into a structured dataset.
+
+**Tools:** Python • Requests • BeautifulSoup • Pandas
+
+---
+
+## 🤖 Currently Learning
+
+<p align="center">
+
+`🐍 Python` → `🐼 Pandas` → `📊 Statistics` → `🔍 EDA` → `🧠 Machine Learning`
+
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2200&pause=600&color=F7DF1E&center=true&vCenter=true&width=700&lines=Learning+Every+Day+%F0%9F%93%9A;Building+Real+Projects+%F0%9F%9A%80;Analyzing+Real+Data+%F0%9F%93%8A;Becoming+a+Data+Scientist+%F0%9F%A4%96" />
+</p>
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
----
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-## 🐍 Contribution Animation
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
 </p>
 
 ---
 
-## 🎯 My Goal
+## 🐍 Contribution Snake
 
 <p align="center">
-  <b>Learn → Practice → Build → Analyze → Improve 🚀</b>
-</p>
 
-> 💡 **"Data is everywhere. My goal is to turn data into meaningful insights."**
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
+
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 💡 Data Science Quote
+
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🌐 Connect With Me
 
 <p align="center">
 
 <a href="https://www.linkedin.com/feed/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-## 🌱 Keep Learning. Keep Building. Keep Growing.
+<h3 align="center">
+
+🚀 "Turning Data Into Insights, One Project At A Time." 📊
+
+</h3>
 
 <p align="center">
-  ⭐ Thanks for visiting my GitHub profile! ⭐
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  ⭐ Thanks for visiting my profile! ⭐
 </p>
