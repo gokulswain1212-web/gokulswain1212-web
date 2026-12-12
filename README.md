@@ -1,12 +1,16 @@
 # 👋 GOKUL CHANDRA SWAIN
 
 <p align="center">
-  <img src="./assets/gokul-ai-ml-banner.gif" width="100%" alt="Gokul Chandra Swain - AI/ML Engineer">
+  <img
+    src="https://raw.githubusercontent.com/gokulswain1212-web/gokulswain1212-web/main/assets/gokul-ai-ml-banner.gif"
+    width="100%"
+    alt="Gokul AI/ML Engineer Animated Banner"
+  />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gokulswain1212-web&style=for-the-badge&color=blueviolet" alt="Profile views">
-</p>
+---
+
+## 🚀 ABOUT ME
 
 ---
 
