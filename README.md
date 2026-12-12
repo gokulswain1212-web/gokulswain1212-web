@@ -12,10 +12,6 @@
 
 ## 🚀 ABOUT ME
 
----
-
-## 🚀 ABOUT ME
-
 💡 Passionate about Artificial Intelligence, Machine Learning and Data Science.
 
 🎓 BCA Graduate | 2026
